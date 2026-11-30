@@ -1,0 +1,35 @@
+Subject A: This Thursday: a free evening on money
+
+Subject B: Two days until class
+
+Preview text: 90 minutes, live with me, and free.
+
+Send: Tuesday, December 1, 8:00 am PT
+
+Audience: full Kit list, excluding masterclass-dec3 (already registered), mwm-buyer and new quiz leads
+
+------------------------------------------------------------
+
+Hi {{ subscriber.first_name | default: "there" }},
+
+This Thursday at 5:30 pm PT, I'm teaching a free live masterclass: Opening the Flow of Money.
+
+In 90 minutes, you'll find the quiet stop in your money story, the place that says "this far and no further," and set a new money set point.
+
+FREE LIVE MASTERCLASS
+Opening the Flow of Money: Letting Go of Your Stops
+Thursday, December 3
+5:30 to 7:00 pm PT, live on Zoom
+Free, 90 minutes with Lisa
+
+Save my free seat:
+https://www.lisakalmin.com/masterclass/?utm_source=kit&utm_medium=email&utm_campaign=mwm-dec3&utm_content=inv-dec1
+
+Bring a journal. I'll bring the rest.
+
+To your abundant flow!
+Lisa
+
+Lisa Kalmin
+Transformational Mindset Wizard
+Author of "The Problem Is How You See the Problem"

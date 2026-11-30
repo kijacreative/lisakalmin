@@ -670,6 +670,16 @@ dict(id='inv-2', send='Monday, November 30, 9:00 am PT', audience=A4i, note=INV,
   ],
   ps=[P('**P.S.** Reply with the number that sounds most like you. I read every reply, and it helps me shape the class.')]),
 
+dict(id='inv-dec1', send='Tuesday, December 1, 8:00 am PT', audience=A4i, note=INV,
+  subject_a='This Thursday: a free evening on money', subject_b='Two days until class',
+  preview='90 minutes, live with me, and free.',
+  body=[
+    P('This Thursday at **5:30 pm PT**, I\'m teaching a free live masterclass: **Opening the Flow of Money.**'),
+    P('In 90 minutes, you\'ll find the quiet stop in your money story, the place that says "this far and no further," and set a new money set point.'),
+    CLASS_CARD(mcl('inv-dec1')),
+    P("Bring a journal. I'll bring the rest."),
+  ]),
+
 dict(id='inv-3', send='Wednesday, December 2, 9:00 am PT', audience=A4i, note=INV,
   subject_a='Tomorrow night, 5:30 pm PT', subject_b='Save your seat for tomorrow',
   preview='A free live masterclass with me. 90 minutes on Zoom.',
@@ -678,6 +688,16 @@ dict(id='inv-3', send='Wednesday, December 2, 9:00 am PT', audience=A4i, note=IN
     QUOTE('Lisa is one of the most effective people I know at coaching.', '**Nicole Kalil**, Founder and CEO, WomanWhisperer'),
     P("Come as you are. You don't need to prepare anything except a journal and 90 minutes for yourself. I'll take you through the exercises live, and you can ask me your questions directly."),
     CLASS_CARD(mcl('inv-3')),
+  ]),
+
+dict(id='inv-dec3-am', send='Thursday, December 3, 8:00 am PT', audience=A4i, note=INV,
+  subject_a='Tonight: Opening the Flow of Money', subject_b='See you tonight?',
+  preview='Free, live, 90 minutes. Your seat is still open.',
+  body=[
+    P("Tonight's the night. At **5:30 pm PT**, I'm opening my virtual classroom for a free live masterclass."),
+    P('Give yourself 90 minutes to see your money story clearly, and leave with 4 actions you can take the same day.'),
+    CLASS_CARD(mcl('inv-dec3-am'), 'Save my seat for tonight'),
+    P('See you tonight.'),
   ]),
 
 dict(id='inv-4', send='Thursday, December 3, 2:00 pm PT', audience=A4i, note=INV,

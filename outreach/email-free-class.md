@@ -23,8 +23,10 @@ The finished emails are in `outreach/emails/4-free-class-dec3/` (Kit HTML and pl
 |---|---|---|---|
 | `inv-1` | Fri Nov 27, 10:00 am PT | Main list, not registered | You're invited: a free evening with me |
 | `inv-2` | Mon Nov 30, 9:00 am PT | Main list, not registered | "There's never quite enough" |
+| `inv-dec1` | Tue Dec 1, 8:00 am PT | Main list, not registered | This Thursday: a free evening on money |
 | `main-1` | Tue Dec 1, 9:00 am PT | Main list (Series 2; its P.S. now invites to the class) | The money story you didn't choose |
 | `inv-3` | Wed Dec 2, 9:00 am PT | Main list, not registered | Tomorrow night, 5:30 pm PT |
+| `inv-dec3-am` | Thu Dec 3, 8:00 am PT | Main list, not registered | Tonight: Opening the Flow of Money |
 | `inv-4` | Thu Dec 3, 2:00 pm PT | Main list, not registered | Today at 5:30 pm PT |
 | `reg-0` | Right away on sign-up | Registrants | You're in! Your Zoom link for Thursday |
 | `reg-1` | Wed Dec 2, 9:00 am PT | `masterclass-dec3` | Tomorrow: what to bring |
