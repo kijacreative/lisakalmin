@@ -48,7 +48,7 @@ With only one seat of cushion, the Q&A and 15-minute calls in section 6 are **pl
 
 ## 2. The code and links
 
-**One code: MIRACLE200.** Create it in Kit (Products > Money Wealth and Miracles > Discount codes) as $200 off, pay in full, **starting Thursday, December 3 at 5:30 pm PT (when the free class begins, so Lisa can share it at the end) and expiring Monday, December 14 at 5:30 pm PT**. Turn FLOW200 off in Kit. Do not create QUIZ200 or FRIEND200.
+**One code: MIRACLE200.** Create it in Kit (Products > Money Wealth and Miracles > Discount codes) as $200 off, pay in full, **active from Wednesday, December 2 (turned on early) and expiring Monday, December 14 at 5:30 pm PT**. Turn FLOW200 off in Kit. Do not create QUIZ200 or FRIEND200.
 
 | Link | When | Who |
 |---|---|---|

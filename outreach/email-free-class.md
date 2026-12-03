@@ -13,8 +13,8 @@ The finished emails are in `outreach/emails/4-free-class-dec3/` (Kit HTML and pl
    - **Redirect:** in the form's settings, set "after subscribing" to `https://www.lisakalmin.com/masterclass/thank-you/`. The page normally sends people there itself; Kit's redirect is the fallback if that fails.
    - **Incentive email:** if the form has double opt-in on, turn it off, or people won't be subscribed (or tagged) until they click a confirm link.
 3. **Confirmation email:** make `reg-0.html` the first email for this form (a one-email sequence or automation on the `masterclass-dec3` tag, sent right away). The old `email/confirmation.html` still has the Nov 19 date and Zoom link.
-4. **Zoom:** create the Dec 3 meeting. Put its link in `reg-0`, `reg-1` and `reg-2` (`[ZOOM LINK]`), and in `masterclass/event.js` (`zoomUrl`) so the calendar buttons carry it.
-5. **MIRACLE200:** set the code's start in Kit to **Thursday, December 3 at 5:30 pm PT** (it was Dec 4, 12:00 am), so Lisa can share it at the end of class. The course page already shows $597 from that moment.
+4. **Zoom:** create the Dec 3 meeting. Put its link in `reg-0`, `reg-1`, `reg-2` and `reg-2b` (`[ZOOM LINK]`), and in `masterclass/event.js` (`zoomUrl`) so the calendar buttons carry it.
+5. **MIRACLE200:** turned on early, on Wednesday, December 2. The course page shows $597 with `?code=MIRACLE200` from that day; the code in Kit must be active too.
 6. **After class:** tag live attendees `masterclass-dec3-attended` from Zoom's attendance report, before `reg-3` goes out at 7:15 pm. Add the replay link to `reg-3` and `reg-4` (`[REPLAY LINK]`).
 
 ## Schedule
@@ -31,6 +31,7 @@ The finished emails are in `outreach/emails/4-free-class-dec3/` (Kit HTML and pl
 | `reg-0` | Right away on sign-up | Registrants | You're in! Your Zoom link for Thursday |
 | `reg-1` | Wed Dec 2, 9:00 am PT | `masterclass-dec3` | Tomorrow: what to bring |
 | `reg-2` | Thu Dec 3, 4:30 pm PT | `masterclass-dec3` | We start in one hour |
+| `reg-2b` | Thu Dec 3, 5:25 pm PT | `masterclass-dec3` | We're starting now |
 | `reg-3` | Thu Dec 3, 7:15 pm PT | `masterclass-dec3` (attended and missed versions in one email) | Your attendee price (and the replay) |
 | `reg-4` | Sat Dec 5, 10:00 am PT | `masterclass-dec3` | What happens after you find the stop |
 | `mc-5` to `mc-7` | Dec 8, 11 and 14 | `masterclass-nov19` **or** `masterclass-dec3` (Series 1) | Bring a pal… / Before the weekend… / Tonight |

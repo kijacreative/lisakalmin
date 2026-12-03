@@ -1,0 +1,27 @@
+Subject A: We're starting now
+
+Subject B: Class is starting: join here
+
+Preview text: Tap to join. Grab your journal.
+
+Send: Thursday, December 3, 5:25 pm PT
+
+Audience: tag masterclass-dec3, not mwm-buyer
+
+------------------------------------------------------------
+
+Hi {{ subscriber.first_name | default: "there" }},
+
+We're starting now! Tap below to join, grab your journal, and come as you are.
+
+Join the class on Zoom:
+[ZOOM LINK]
+
+See you in a minute.
+
+To your abundant flow!
+Lisa
+
+Lisa Kalmin
+Transformational Mindset Wizard
+Author of "The Problem Is How You See the Problem"

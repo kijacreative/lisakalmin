@@ -46,12 +46,13 @@ def smart(s):
 def inline(s, strong_cls='s'):
     s = smart(s)
     s = re.sub(r'\*\*(.+?)\*\*', lambda m: f'<strong class="{strong_cls}" style="color:{C["forest"]};">{m.group(1)}</strong>', s)
-    s = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', lambda m: f'<a class="a" href="{m.group(2)}" style="color:{C["rose"]};font-weight:700;text-decoration:underline;">{m.group(1)}</a>', s)
+    s = re.sub(r'\[([^\]]+)\]\((https?://[^)]+|mailto:[^)]+)\)', lambda m: f'<a class="a" href="{m.group(2)}" style="color:{C["rose"]};font-weight:700;text-decoration:underline;">{m.group(1)}</a>', s)
     return s
 
 def plain(s):
     s = smart(s).replace('“', '"').replace('”', '"').replace('’', "'")
     s = re.sub(r'\*\*(.+?)\*\*', r'\1', s)
+    s = re.sub(r',? or \[[^\]]+\]\(mailto:[^)]+\)', '', s)  # plain text: the email-invite link has no use without a link
     s = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'\1 (\2)', s)
     return s
 
@@ -741,7 +742,8 @@ dict(id='reg-1', send='Wednesday, December 2, 9:00 am PT', audience=A4r, note=RE
     P('One more thing. Here is what Megan, a Head of Design, wrote after she went from this class into Money Wealth and Miracles:'),
     QUOTE("She drops personal coaching knowledge as well as practical knowledge that I felt like I missed in high school and college.", '**Megan**, Head of Design'),
     P("I'll tell you more about the course at the end of class, along with a thank-you price for the people who are there."),
-  ]),
+  ],
+  ps=[P('**P.S. Bring a friend.** Is there someone who should be in the room with you tomorrow? Class is more fun with someone you know, and it\'s free for them too. Send them this link to save their own seat: [lisakalmin.com/masterclass](https://www.lisakalmin.com/masterclass/?utm_source=kit&utm_medium=email&utm_campaign=mwm-dec3&utm_content=reg-1-friend), or [invite them by email](mailto:?subject=Come%20to%20this%20free%20class%20with%20me%20tomorrow%3F&body=I%20signed%20up%20for%20a%20free%20live%20masterclass%20with%20Lisa%20Kalmin%20tomorrow%2C%20Thursday%20Dec%203%20at%205%3A30%20pm%20PT%20on%20Zoom%3A%20Opening%20the%20Flow%20of%20Money.%20I%20thought%20of%20you.%20It%27s%20free%2C%20here%27s%20the%20link%3A%20https%3A//www.lisakalmin.com/masterclass/%3Futm_source%3Dkit%26utm_medium%3Demail%26utm_campaign%3Dmwm-dec3%26utm_content%3Dreg-1-friend).')]),
 
 dict(id='reg-2', send='Thursday, December 3, 4:30 pm PT', audience=A4r, note=REG,
   subject_a='We start in one hour', subject_b='Your Zoom link (5:30 pm PT)',
@@ -750,6 +752,15 @@ dict(id='reg-2', send='Thursday, December 3, 4:30 pm PT', audience=A4r, note=REG
     P('We start in one hour. Grab your journal, and come a few minutes early so you\'re settled.'),
     BTN('Join on Zoom at 5:30 pm PT', '[ZOOM LINK]'),
     P("Stay until the end: that's when I share the attendee price for Money Wealth and Miracles. See you soon!"),
+  ]),
+
+dict(id='reg-2b', send='Thursday, December 3, 5:25 pm PT', audience=A4r, note=REG,
+  subject_a="We're starting now", subject_b='Class is starting: join here',
+  preview='Tap to join. Grab your journal.',
+  body=[
+    P("We're starting now! Tap below to join, grab your journal, and come as you are."),
+    BTN('Join the class on Zoom', '[ZOOM LINK]'),
+    P('See you in a minute.'),
   ]),
 
 dict(id='reg-3', send='Thursday, December 3, 7:15 pm PT (right after class)', audience=A4r,
