@@ -3,7 +3,7 @@
 **Goal:** 30 paid seats, a full room (groups are capped at 30), before doors close **Monday, December 14 at 5:30 pm PT** (Module 1 starts then).
 **Today:** 6 booked (Monday, November 23). **Need:** 24 more in 21 days, about 8 a week.
 **Offer, in two phases:**
-- **Nov 24 to Dec 3: full price, $797, for everyone.** No codes. The masterclass code FLOW200 is retired; its links now show $797 and say the code has expired.
+- **Nov 24 to Dec 3: full price, $797, for everyone.** No codes. FLOW200 was reactivated on Dec 3 and now works like MIRACLE200 ($597, same dates).
 - **Dec 4 to Dec 14 at 5:30 pm PT: $597 with MIRACLE200** (pay in full), for warm people only: masterclass registrants, main list clickers, quiz takers, Instagram conversations, retargeting ads and friends of buyers. The rest of the main list stays at full price, and is excluded from the $597 ads.
 
 Checkout is the Kit product `lisakalmin.kit.com/products/copy-of-money-wealth-miracles`.
@@ -48,7 +48,7 @@ With only one seat of cushion, the Q&A and 15-minute calls in section 6 are **pl
 
 ## 2. The code and links
 
-**One code: MIRACLE200.** Create it in Kit (Products > Money Wealth and Miracles > Discount codes) as $200 off, pay in full, **active from Wednesday, December 2 (turned on early) and expiring Monday, December 14 at 5:30 pm PT**. Turn FLOW200 off in Kit. Do not create QUIZ200 or FRIEND200.
+**One code: MIRACLE200.** Create it in Kit (Products > Money Wealth and Miracles > Discount codes) as $200 off, pay in full, **active from Wednesday, December 2 (turned on early) and expiring Monday, December 14 at 5:30 pm PT**. Keep FLOW200 active in Kit with the same $200 off and dates (reactivated Dec 3). Do not create QUIZ200 or FRIEND200.
 
 | Link | When | Who |
 |---|---|---|
@@ -57,7 +57,7 @@ With only one seat of cushion, the Q&A and 15-minute calls in section 6 are **pl
 
 **Count bookings by channel with UTMs,** since there's one code: `utm_source` is `kit`, `instagram`, `meta` or `cold`, and `utm_content` names the email or ad (each file lists its own). Example: `https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=mc-e4`. For DMs and referrals, ask "who told you about it?" in the welcome reply.
 
-**Site: done.** `course/index.html` shows $597 for `?code=MIRACLE200` only between Dec 4 at 12:00 am PT and Dec 14 at 5:30 pm PT. Before Dec 4 the same link shows $797 with no code. After the deadline, and for FLOW200 at any time, it shows $797 and "The code … has expired." Any other code is ignored. To preview a date, add `&at=2026-12-05T10:00:00-08:00` to the link (display only; Kit still checks the code).
+**Site: done.** `course/index.html` shows $597 for `?code=MIRACLE200` only between Dec 4 at 12:00 am PT and Dec 14 at 5:30 pm PT. Before Dec 4 the same link shows $797 with no code. `?code=FLOW200` works the same way (reactivated Dec 3). After the deadline it shows $797 and "The code … has expired." Any other code is ignored. To preview a date, add `&at=2026-12-05T10:00:00-08:00` to the link (display only; Kit still checks the code).
 
 ---
 
@@ -119,7 +119,7 @@ Pacific time. Main list gets a quiet Thanksgiving week after the masterclass pus
 
 ## 5. Setup checklist (in order)
 
-1. **Kit discount code:** create MIRACLE200, $200 off, pay in full, live Dec 4 at 12:00 am PT to Dec 14 at 5:30 pm PT. Turn FLOW200 off.
+1. **Kit discount code:** create MIRACLE200, $200 off, pay in full, live Dec 4 at 12:00 am PT to Dec 14 at 5:30 pm PT. Keep FLOW200 active with the same settings.
 2. **Course page:** done (section 2). After deploying, check `?code=MIRACLE200` shows $797 now, and with `&at=2026-12-05T10:00:00-08:00` shows $597. On Dec 4, click through to Kit's checkout and confirm $597.
 3. **Kit tags and automations:** `mwm-buyer` on purchase (and remove from all sequences); tag the 6 current buyers `mwm-buyer` by hand if they aren't already; link triggers for `mwm-clicked`; import Zoom attendees as `masterclass-attended`. Then build the L1, L2 and L3 segments and upload them to Meta (section 3).
 4. **Meta pixel and Conversions API** through GTM (GTM-PCBSRF9P), with a `Lead` tag triggered by the `quiz_lead` dataLayer event the quiz now sends and a `Purchase` event on Kit's purchase (Kit's own Meta pixel setting on the product, or the thank-you redirect). Details in `meta-ads.md`.
