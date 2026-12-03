@@ -29,6 +29,17 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "code"
+        }
+      ],
+      "destination": "/course/",
+      "permanent": false
+    },
+    {
       "source": "/blogs-podcasts/",
       "destination": "/blog/",
       "permanent": true
