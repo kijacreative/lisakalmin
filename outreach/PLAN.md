@@ -57,7 +57,7 @@ With only one seat of cushion, the Q&A and 15-minute calls in section 6 are **pl
 
 **Count bookings by channel with UTMs,** since there's one code: `utm_source` is `kit`, `instagram`, `meta` or `cold`, and `utm_content` names the email or ad (each file lists its own). Example: `https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=mc-e4`. For DMs and referrals, ask "who told you about it?" in the welcome reply.
 
-**Site: done.** `course/index.html` shows $597 for `?code=MIRACLE200` only between Dec 4 at 12:00 am PT and Dec 14 at 5:30 pm PT. Before Dec 4 the same link shows $797 with no code. `?code=FLOW200` works the same way (reactivated Dec 3). After the deadline it shows $797 and "The code … has expired." Any other code is ignored. To preview a date, add `&at=2026-12-05T10:00:00-08:00` to the link (display only; Kit still checks the code).
+**Site: done.** Until Dec 14 at 5:30 pm PT, `course/index.html` shows $597 and the code **MIRACLE200 to every visitor**, with or without a code in the link (changed Dec 4). A `?code=FLOW200` link shows FLOW200 instead, and the checkout applies whichever code is shown. Any other code falls back to MIRACLE200. After the deadline the page shows $797, and a link with a code says "The code … has expired." To preview a date, add `&at=2026-12-15T10:00:00-08:00` to the link (display only; Kit still checks the code).
 
 ---
 
