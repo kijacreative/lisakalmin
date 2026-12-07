@@ -1,0 +1,49 @@
+Subject A: Your questions, answered
+
+Subject B: "Is this right for me?"
+
+Preview text: The questions I hear most this week, and your $597 price.
+
+Send: Thursday, December 10, 9:00 am PT
+
+Audience: tags masterclass-nov19 OR masterclass-dec3, not mwm-buyer
+
+------------------------------------------------------------
+
+Hi {{ subscriber.first_name | default: "there" }},
+
+Here are the questions I've been answering since class, in case one of them is yours.
+
+"WHAT IF I MISS A SESSION?"
+
+Every session is recorded, and you get the replay. Come live when you can, because that's where the coaching happens.
+
+"IS THIS ABOUT BUDGETING OR INVESTING?"
+
+No. It's the layer underneath: what you believe about money, where that came from, and how it shapes what you charge, earn, keep and receive.
+
+"I'VE DONE MONEY WORK BEFORE. IS THIS DIFFERENT?"
+
+Most people in the room have. The difference is live coaching in a small group. I hear the stop in your words, and we work it right there.
+
+"CAN I AFFORD IT RIGHT NOW?"
+
+Please take care of your basics first. If it's a stretch that feels exciting rather than frightening, that is often the exact edge where a set point moves.
+
+YOUR MASTERCLASS PRICE
+$597 (regularly $797)
+Paid in full, with the code MIRACLE200
+Through Monday, December 14 at 5:30 pm PT
+Code: MIRACLE200
+
+Join for $597:
+https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-a2
+
+To your abundant flow!
+Lisa
+
+Lisa Kalmin
+Transformational Mindset Wizard
+Author of "The Problem Is How You See the Problem"
+
+P.S. Still deciding? Hit reply with your question. I answer every one myself.

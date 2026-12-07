@@ -1,5 +1,7 @@
 # Money Wealth and Miracles: 30 seats by December 14
 
+> **Final sprint, Dec 7 to 14:** 9 seats, 11 more needed. The day-by-day plan, targets and decisions are in [`sprint/SPRINT.md`](sprint/SPRINT.md). The sprint emails (Series 5, 6 and 7) replace the Dec 8 to 14 emails listed below.
+
 **Goal:** 30 paid seats, a full room (groups are capped at 30), before doors close **Monday, December 14 at 5:30 pm PT** (Module 1 starts then).
 **Today:** 6 booked (Monday, November 23). **Need:** 24 more in 21 days, about 8 a week.
 **Offer, in two phases:**

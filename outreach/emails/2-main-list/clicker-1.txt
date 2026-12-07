@@ -4,7 +4,7 @@ Subject B: A note just for you, {{ subscriber.first_name | default: "friend" }}
 
 Preview text: You took a look at Money Wealth and Miracles. Here's something to help.
 
-Send: Tuesday, December 8, 10:00 am PT
+Send: REPLACED by the final sprint series (do not send). Was: Tuesday, December 8, 10:00 am PT
 
 Audience: tag mwm-clicked, not mwm-buyer (broadcast to the tag at send time)
 

@@ -1,0 +1,33 @@
+Subject A: Who would you bring with you?
+
+Subject B: A seat for your friend
+
+Preview text: Your friend gets $200 off too, through Monday.
+
+Send: Tuesday, December 8, 10:00 am PT
+
+Audience: tag mwm-buyer (the people who have joined)
+
+------------------------------------------------------------
+
+Hi {{ subscriber.first_name | default: "there" }},
+
+I'm so glad you're joining us. Six days from now, we begin.
+
+One question: is there someone you would love to have in the room with you? A friend, a sister, a business partner. When you do this work beside someone you see every day, it sticks.
+
+Anyone you invite gets $597 instead of $797 with the code MIRACLE200, through Monday, December 14 at 5:30 pm PT.
+
+Open my friend link:
+https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=referral&utm_medium=email&utm_campaign=mwm-dec&utm_content=ref-{{subscriber.id}}
+
+Copy that page's address and send it by text or message.
+
+Your Zoom link and everything you need for Monday will arrive before we begin. See you soon!
+
+To your abundant flow!
+Lisa
+
+Lisa Kalmin
+Transformational Mindset Wizard
+Author of "The Problem Is How You See the Problem"

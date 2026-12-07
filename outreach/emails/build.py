@@ -793,12 +793,174 @@ dict(id='reg-4', send='Saturday, December 5, 10:00 am PT', audience=A4r, note=RE
 ]
 for e in series4: e.update(series=S4, sign=FLOW)
 
+# ---------------------------------------------------------------- Final sprint, Dec 7 to 14 (Series 5, 6, 7)
+# These replace mc-5 to mc-7 (Series 1) and main-4, main-5, clicker-1 to 3 and last-call (Series 2).
+from urllib.parse import quote as _q
+SPRINT = 'Replaces the older Dec 8 to 14 emails; see outreach/sprint/SPRINT.md.'
+A5 = 'tags masterclass-nov19 OR masterclass-dec3, not mwm-buyer'
+A6 = 'full Kit list, excluding masterclass-nov19, masterclass-dec3, mwm-buyer and quiz-lead (quiz leads keep their nurture)'
+A7 = 'tag mwm-buyer (the people who have joined)'
+a5 = lambda n: utm(f'sp-a{n}', code=True)
+m6 = lambda n: utm(f'sp-m{n}')
+m6c = lambda n: utm(f'sp-m{n}', code=True)
+# each subscriber's own friend link: the friend gets MIRACLE200, and the link says who sent them
+REF = COURSE + '?code=MIRACLE200&utm_source=referral&utm_medium=email&utm_campaign=mwm-dec&utm_content=ref-{{subscriber.id}}'
+REF_FULL = COURSE + '?utm_source=referral&utm_medium=email&utm_campaign=mwm-dec&utm_content=ref-{{subscriber.id}}'
+def invite_mail(link, price_line):
+    body = ("I'm joining Lisa Kalmin's live course, Money Wealth and Miracles. It starts Monday, December 14 at 5:30 pm PT "
+            "on Zoom, six evenings in a small group. " + price_line + " Want to do it with me? " + link)
+    return 'mailto:?subject=' + _q('Do this course with me?') + '&body=' + _q(body, safe='{}')
+INV_CODE = invite_mail(REF, 'With the code MIRACLE200 it is $597 instead of $797 until we start.')
+SESSIONS = UL('**Six live sessions on Zoom:** Dec 14, Jan 5, Jan 18, Jan 28, Feb 4 and Feb 11, 5:30 to 7:00 pm PT, all recorded',
+              '**Live coaching and Q&A** with me in every session',
+              '**A breakthrough assignment** between sessions',
+              '**A small group** of 15 to 30, plus a private WhatsApp group')
+FRIEND_PS = P("**P.S. Bring a friend.** Someone you'd love to do this with gets **$597 with MIRACLE200** too. "
+              "Send them [your friend link](" + REF + "), or [invite them by email](" + INV_CODE + ").")
+
+series5 = [
+dict(id='sp-a1', send='Tuesday, December 8, 9:00 am PT',
+  subject_a='One week from tonight', subject_b='Next Monday, 5:30 pm PT',
+  preview='Your $597 seat, and what happens in our first session.',
+  body=[
+    P("One week from tonight, a small group of us meets for the first session of **Money Wealth and Miracles**, and I'd love for you to be in it."),
+    P('In class you found a stop. In our first session we go one layer deeper: where that stop came from, what it has been protecting, and the new set point you\'re ready to hold. Then you take it home as your first breakthrough assignment.'),
+    SESSIONS,
+    CODE_CARD(a5(1), eyebrow='Your masterclass price'),
+  ],
+  ps=[FRIEND_PS]),
+
+dict(id='sp-a2', send='Thursday, December 10, 9:00 am PT',
+  subject_a='Your questions, answered', subject_b='"Is this right for me?"',
+  preview='The questions I hear most this week, and your $597 price.',
+  body=[
+    P("Here are the questions I've been answering since class, in case one of them is yours."),
+    H('"What if I miss a session?"'),
+    P("Every session is recorded, and you get the replay. Come live when you can, because that's where the coaching happens."),
+    H('"Is this about budgeting or investing?"'),
+    P("No. It's the layer underneath: what you believe about money, where that came from, and how it shapes what you charge, earn, keep and receive."),
+    H('"I\'ve done money work before. Is this different?"'),
+    P("Most people in the room have. The difference is live coaching in a small group. I hear the stop in your words, and we work it right there."),
+    H('"Can I afford it right now?"'),
+    P("Please take care of your basics first. If it's a stretch that feels exciting rather than frightening, that is often the exact edge where a set point moves."),
+    CODE_CARD(a5(2), eyebrow='Your masterclass price'),
+  ],
+  ps=[P("**P.S.** Still deciding? Hit reply with your question. I answer every one myself.")]),
+
+dict(id='sp-a3', send='Saturday, December 12, 10:00 am PT',
+  subject_a='Who would you bring?', subject_b='Do this with someone you love',
+  preview='Your friend gets $597 too, through Monday.',
+  body=[
+    P('Some of my favorite breakthroughs happen in pairs: two sisters, a business partner, best friends, a couple. When you change your money story beside someone you see every day, it sticks.'),
+    P("So here's an invitation for you **and** a friend: you each join for **$597 with MIRACLE200**, through Monday at 5:30 pm PT."),
+    H('Send them your friend link'),
+    BTN('Open my friend link', REF),
+    P("Copy that page's address and send it by text or message, or [invite them by email](" + INV_CODE + ")."),
+    CODE_CARD(a5(3), label='Join for $597', eyebrow='Your seat', who='$597 each, paid in full, with MIRACLE200'),
+  ]),
+
+dict(id='sp-a4', send='Sunday, December 13, 5:30 pm PT',
+  subject_a='24 hours from now', subject_b='This time tomorrow',
+  preview='We begin tomorrow at 5:30 pm PT.',
+  body=[
+    P('Twenty-four hours from now, we begin.'),
+    P("If you've been carrying this decision all week, here's a simple test: imagine Tuesday morning. Which feels lighter, having started, or still wondering?"),
+    CODE_CARD(a5(4), label='Take my seat for $597', eyebrow='Starts tomorrow'),
+  ],
+  ps=[FRIEND_PS]),
+
+dict(id='sp-a5', send='Monday, December 14, 8:00 am PT',
+  subject_a='Tonight, 5:30 pm PT', subject_b='We begin tonight (your $597 ends at 5:30)',
+  preview='The last few hours to join for $597.',
+  body=[
+    P('Tonight is the night. Money Wealth and Miracles begins at **5:30 pm PT**, and the $597 price with MIRACLE200 ends when we start.'),
+    P('Remember the stop you found in class? This is the moment to decide whether it gets to make this decision for you.'),
+    CODE_CARD(a5(5), label='Join before 5:30 pm PT', eyebrow='Last day'),
+    P("I'll see you tonight."),
+  ]),
+
+dict(id='sp-a6', send='Monday, December 14, 3:00 pm PT',
+  subject_a='2½ hours', subject_b='Doors close at 5:30',
+  preview='We begin at 5:30 pm PT.',
+  body=[
+    P('In two and a half hours, our group meets for the first time. There is still a seat for you, at **$597 with MIRACLE200**.'),
+    BTN('Take my seat', a5(6)),
+    P('See you at 5:30.'),
+  ]),
+]
+for e in series5: e.update(series='Series 5 · Final sprint · Masterclass people (MIRACLE200)', audience=A5, sign=FLOW, note=SPRINT)
+
+series6 = [
+dict(id='sp-m1', send='Tuesday, December 8, 11:00 am PT',
+  subject_a='Six evenings, starting Monday', subject_b='A small group, and a seat for you',
+  preview='Money Wealth and Miracles begins December 14.',
+  body=[
+    P("Next Monday evening, I'm starting **Money Wealth and Miracles**, my live course for rewriting the money story you grew up with, and there are still seats in the group."),
+    P("It's six evenings with me on Zoom, in a small group where I coach you directly. We find the beliefs that set your money set point, let go of the ones you've outgrown, and practise holding more between sessions."),
+    SESSIONS,
+    COND('mwm-clicked', [CODE_CARD(m6c(1), eyebrow='Your price, through Monday')], [COURSE_CARD(m6(1))]),
+  ],
+  ps=[P("**P.S.** Know someone who should be in the room? Send them [the course page](" + REF_FULL + "). It's more fun with a friend.")]),
+
+dict(id='sp-m2', send='Friday, December 11, 9:00 am PT',
+  subject_a='"Why didn\'t anyone tell me this before?"', subject_b='What happens in the first session',
+  preview='What students say after six evenings together.',
+  body=[
+    P("A student wrote that to me during the course, and I hear it every time."),
+    QUOTE("Having direct access to Lisa is immeasurable. I noticed myself a few times asking, why didn't anyone tell me this before?", 'A Money Wealth and Miracles student'),
+    P("What changes isn't a budget. It's the way you see money: the quiet rule that says how much is safe to have, to charge, to receive. Once you can see it, you can change it, and we do that together, live, over six evenings."),
+    P('We begin **Monday, December 14 at 5:30 pm PT**. Every session is recorded.'),
+    COND('mwm-clicked', [CODE_CARD(m6c(2), eyebrow='Your price, through Monday')], [COURSE_CARD(m6(2), 'Join Money Wealth and Miracles')]),
+  ]),
+
+dict(id='sp-m3', send='Sunday, December 13, 4:00 pm PT',
+  subject_a='We begin tomorrow', subject_b='Tomorrow, 5:30 pm PT',
+  preview='The last day to join before the group starts.',
+  body=[
+    P('Tomorrow at 5:30 pm PT, our group meets for the first time.'),
+    P("If money has felt harder than it should this year, this is the room I'd want you in: six evenings, a small group, and me coaching you through the story underneath it."),
+    COND('mwm-clicked', [CODE_CARD(m6c(3), eyebrow='Your price, through tomorrow')], [COURSE_CARD(m6(3), 'Take my seat')]),
+  ]),
+
+dict(id='sp-m4', send='Monday, December 14, 2:00 pm PT',
+  subject_a='Doors close at 5:30 pm PT', subject_b='3½ hours',
+  preview='We begin tonight.',
+  body=[
+    P("Money Wealth and Miracles begins tonight at **5:30 pm PT**. Enrollment closes when we start, and the next group won't be until later in the year."),
+    COND('mwm-clicked', [CODE_CARD(m6c(4), label='Join before 5:30 pm PT', eyebrow='Last day')], [COURSE_CARD(m6(4), 'Join before 5:30 pm PT')]),
+    P('See you tonight, I hope.'),
+  ]),
+]
+for e in series6: e.update(series='Series 6 · Final sprint · Main list', audience=A6, sign=ABUND,
+                           note=SPRINT + ' Clickers (mwm-clicked) see the MIRACLE200 card; everyone else sees $797. If Lisa opens $597 to the whole list for the last 48 hours, use the clicker card for sp-m3 and sp-m4.')
+
+series7 = [
+dict(id='sp-b1', send='Tuesday, December 8, 10:00 am PT',
+  subject_a='Who would you bring with you?', subject_b='A seat for your friend',
+  preview='Your friend gets $200 off too, through Monday.',
+  body=[
+    P("I'm so glad you're joining us. Six days from now, we begin."),
+    P('One question: is there someone you would love to have in the room with you? A friend, a sister, a business partner. When you do this work beside someone you see every day, it sticks.'),
+    P('Anyone you invite gets **$597 instead of $797** with the code **MIRACLE200**, through Monday, December 14 at 5:30 pm PT.'),
+    BTN('Open my friend link', REF),
+    P("Copy that page's address and send it by text or message, or [invite them by email](" + INV_CODE + ")."),
+    P("Your Zoom link and everything you need for Monday will arrive before we begin. See you soon!"),
+  ]),
+]
+for e in series7: e.update(series='Series 7 · Final sprint · Bring a friend (people who joined)', audience=A7, sign=FLOW, note=SPRINT)
+
+# the older emails these replace
+for e in series1 + series2:
+    if e['id'] in ('mc-5', 'mc-6', 'mc-7', 'main-4', 'main-5', 'clicker-1', 'clicker-2', 'clicker-3', 'last-call'):
+        e['send'] = 'REPLACED by the final sprint series (do not send). Was: ' + e['send']
+
 # ---------------------------------------------------------------- write
 def write(path, s):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w') as f: f.write(s)
 
-folders = {'1-masterclass': series1, '2-main-list': series2, '4-free-class-dec3': series4}
+folders = {'1-masterclass': series1, '2-main-list': series2, '4-free-class-dec3': series4,
+           '5-sprint-masterclass': series5, '6-sprint-main-list': series6, '7-sprint-buyers': series7}
 for folder, emails in folders.items():
     for e in emails:
         write(f'{OUT}/{folder}/{e["id"]}.html', page(e))
@@ -812,7 +974,10 @@ cards = []
 for folder, title, emails in [('1-masterclass', 'Series 1 · Masterclass sign-ups', series1),
                               ('2-main-list', 'Series 2 · Full email list', series2),
                               ('3-sourced', 'Series 3 · Sourced list (plain text)', series3),
-                              ('4-free-class-dec3', 'Series 4 · Free masterclass, Thursday Dec 3', series4)]:
+                              ('4-free-class-dec3', 'Series 4 · Free masterclass, Thursday Dec 3', series4),
+                              ('5-sprint-masterclass', 'Series 5 · Final sprint · Masterclass people', series5),
+                              ('6-sprint-main-list', 'Series 6 · Final sprint · Main list', series6),
+                              ('7-sprint-buyers', 'Series 7 · Final sprint · Bring a friend', series7)]:
     cards.append(f'<h2>{title}</h2>')
     for e in emails:
         cards.append(f'<p class="meta"><b>{e["id"]}</b> · {html.escape(e["send"])} · {html.escape(plain(e["subject_a"]))}</p>'

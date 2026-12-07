@@ -1,0 +1,46 @@
+Subject A: Six evenings, starting Monday
+
+Subject B: A small group, and a seat for you
+
+Preview text: Money Wealth and Miracles begins December 14.
+
+Send: Tuesday, December 8, 11:00 am PT
+
+Audience: full Kit list, excluding masterclass-nov19, masterclass-dec3, mwm-buyer and quiz-lead (quiz leads keep their nurture)
+
+------------------------------------------------------------
+
+Hi {{ subscriber.first_name | default: "there" }},
+
+Next Monday evening, I'm starting Money Wealth and Miracles, my live course for rewriting the money story you grew up with, and there are still seats in the group.
+
+It's six evenings with me on Zoom, in a small group where I coach you directly. We find the beliefs that set your money set point, let go of the ones you've outgrown, and practise holding more between sessions.
+
+- Six live sessions on Zoom: Dec 14, Jan 5, Jan 18, Jan 28, Feb 4 and Feb 11, 5:30 to 7:00 pm PT, all recorded
+- Live coaching and Q&A with me in every session
+- A breakthrough assignment between sessions
+- A small group of 15 to 30, plus a private WhatsApp group
+
+{% if subscriber.tags contains "mwm-clicked" %}YOUR PRICE, THROUGH MONDAY
+$597 (regularly $797)
+Paid in full, with the code MIRACLE200
+Through Monday, December 14 at 5:30 pm PT
+Code: MIRACLE200
+
+Join for $597:
+https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m1{% else %}MONEY WEALTH AND MIRACLES
+Begins Monday, December 14
+Six live sessions on Zoom, 5:30 to 7:00 pm PT
+Every session recorded, $797
+
+See the course and the dates:
+https://www.lisakalmin.com/course/?utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m1{% endif %}
+
+To your abundance!
+Lisa
+
+Lisa Kalmin
+Transformational Mindset Wizard
+Author of "The Problem Is How You See the Problem"
+
+P.S. Know someone who should be in the room? Send them the course page (https://www.lisakalmin.com/course/?utm_source=referral&utm_medium=email&utm_campaign=mwm-dec&utm_content=ref-{{subscriber.id}}). It's more fun with a friend.

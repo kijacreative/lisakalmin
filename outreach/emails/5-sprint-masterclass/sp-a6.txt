@@ -1,0 +1,27 @@
+Subject A: 2½ hours
+
+Subject B: Doors close at 5:30
+
+Preview text: We begin at 5:30 pm PT.
+
+Send: Monday, December 14, 3:00 pm PT
+
+Audience: tags masterclass-nov19 OR masterclass-dec3, not mwm-buyer
+
+------------------------------------------------------------
+
+Hi {{ subscriber.first_name | default: "there" }},
+
+In two and a half hours, our group meets for the first time. There is still a seat for you, at $597 with MIRACLE200.
+
+Take my seat:
+https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-a6
+
+See you at 5:30.
+
+To your abundant flow!
+Lisa
+
+Lisa Kalmin
+Transformational Mindset Wizard
+Author of "The Problem Is How You See the Problem"
