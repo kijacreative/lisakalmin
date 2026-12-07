@@ -2,7 +2,7 @@
 
 **Where we are:** 9 people have joined Money Wealth and Miracles.
 **Goal:** at least 20 by Monday, December 14 at 5:30 pm PT, so **11 more in 7 days**. We plan for 13, because some channels will come in under.
-**Price:** $797. **$597 with MIRACLE200** (on now, ends Dec 14 at 5:30 pm PT) for warm people: masterclass registrants (Nov 19 and Dec 3), main-list clickers, Instagram conversations, Lisa's candidate list, and friends of anyone in the course. The main list stays at $797 unless Lisa decides otherwise (see "Decisions").
+**Price:** **$597 with MIRACLE200 for everyone this final week** (regularly $797). It's on now and ends Dec 14 at 5:30 pm PT, when the group begins.
 
 ## Where the 11 come from
 
@@ -49,11 +49,10 @@ Quiz leads stay on their own nurture emails (`email-quiz-nurture.md`) and aren't
 
 ## Decisions for Lisa on today's call
 
-1. **Open $597 to the whole list for the last 48 hours (Sun and Mon)?** It's the usual last push, and the code is already out in DMs and to warm groups. Yes: `sp-m3` and `sp-m4` use the code card for everyone. No: only clickers see it.
-2. **Candidate list:** who's on it, and does Lisa send from her own inbox (recommended) or from Kit?
-3. **Videos:** can she record V4 to V6 today? Each is under a minute, on her phone.
-4. **DM time:** 30 minutes a day from Lisa, or does the team send the first message and hand warm replies to her?
-5. **Replay and Zoom links:** confirm the Dec 3 replay link stays up through Dec 14 for no-shows.
+1. **Candidate list:** who's on it, and does Lisa send from her own inbox (recommended) or from Kit?
+2. **Videos:** can she record V4 to V6 today? Each is under a minute, on her phone.
+3. **DM time:** 30 minutes a day from Lisa, or does the team send the first message and hand warm replies to her?
+4. **Replay and Zoom links:** confirm the Dec 3 replay link stays up through Dec 14 for no-shows.
 
 ## Track it every evening
 

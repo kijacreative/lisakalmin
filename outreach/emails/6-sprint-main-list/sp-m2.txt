@@ -21,20 +21,14 @@ What changes isn't a budget. It's the way you see money: the quiet rule that say
 
 We begin Monday, December 14 at 5:30 pm PT. Every session is recorded.
 
-{% if subscriber.tags contains "mwm-clicked" %}YOUR PRICE, THROUGH MONDAY
+THROUGH MONDAY
 $597 (regularly $797)
 Paid in full, with the code MIRACLE200
 Through Monday, December 14 at 5:30 pm PT
 Code: MIRACLE200
 
 Join for $597:
-https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m2{% else %}MONEY WEALTH AND MIRACLES
-Begins Monday, December 14
-Six live sessions on Zoom, 5:30 to 7:00 pm PT
-Every session recorded, $797
-
-Join Money Wealth and Miracles:
-https://www.lisakalmin.com/course/?utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m2{% endif %}
+https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m2
 
 To your abundance!
 Lisa

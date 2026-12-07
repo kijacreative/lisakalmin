@@ -896,9 +896,10 @@ dict(id='sp-m1', send='Tuesday, December 8, 11:00 am PT',
   preview='Money Wealth and Miracles begins December 14.',
   body=[
     P("Next Monday evening, I'm starting **Money Wealth and Miracles**, my live course for rewriting the money story you grew up with, and there are still seats in the group."),
+    P('For this final week, everyone can join for **$597 instead of $797** with the code **MIRACLE200**, until we begin on Monday at 5:30 pm PT.'),
     P("It's six evenings with me on Zoom, in a small group where I coach you directly. We find the beliefs that set your money set point, let go of the ones you've outgrown, and practise holding more between sessions."),
     SESSIONS,
-    COND('mwm-clicked', [CODE_CARD(m6c(1), eyebrow='Your price, through Monday')], [COURSE_CARD(m6(1))]),
+    CODE_CARD(m6c(1), eyebrow='This week only'),
   ],
   ps=[P("**P.S.** Know someone who should be in the room? Send them [the course page](" + REF_FULL + "). It's more fun with a friend.")]),
 
@@ -910,7 +911,7 @@ dict(id='sp-m2', send='Friday, December 11, 9:00 am PT',
     QUOTE("Having direct access to Lisa is immeasurable. I noticed myself a few times asking, why didn't anyone tell me this before?", 'A Money Wealth and Miracles student'),
     P("What changes isn't a budget. It's the way you see money: the quiet rule that says how much is safe to have, to charge, to receive. Once you can see it, you can change it, and we do that together, live, over six evenings."),
     P('We begin **Monday, December 14 at 5:30 pm PT**. Every session is recorded.'),
-    COND('mwm-clicked', [CODE_CARD(m6c(2), eyebrow='Your price, through Monday')], [COURSE_CARD(m6(2), 'Join Money Wealth and Miracles')]),
+    CODE_CARD(m6c(2), eyebrow='Through Monday'),
   ]),
 
 dict(id='sp-m3', send='Sunday, December 13, 4:00 pm PT',
@@ -919,7 +920,7 @@ dict(id='sp-m3', send='Sunday, December 13, 4:00 pm PT',
   body=[
     P('Tomorrow at 5:30 pm PT, our group meets for the first time.'),
     P("If money has felt harder than it should this year, this is the room I'd want you in: six evenings, a small group, and me coaching you through the story underneath it."),
-    COND('mwm-clicked', [CODE_CARD(m6c(3), eyebrow='Your price, through tomorrow')], [COURSE_CARD(m6(3), 'Take my seat')]),
+    CODE_CARD(m6c(3), eyebrow='Through tomorrow'),
   ]),
 
 dict(id='sp-m4', send='Monday, December 14, 2:00 pm PT',
@@ -927,12 +928,12 @@ dict(id='sp-m4', send='Monday, December 14, 2:00 pm PT',
   preview='We begin tonight.',
   body=[
     P("Money Wealth and Miracles begins tonight at **5:30 pm PT**. Enrollment closes when we start, and the next group won't be until later in the year."),
-    COND('mwm-clicked', [CODE_CARD(m6c(4), label='Join before 5:30 pm PT', eyebrow='Last day')], [COURSE_CARD(m6(4), 'Join before 5:30 pm PT')]),
+    CODE_CARD(m6c(4), label='Join before 5:30 pm PT', eyebrow='Last day'),
     P('See you tonight, I hope.'),
   ]),
 ]
 for e in series6: e.update(series='Series 6 · Final sprint · Main list', audience=A6, sign=ABUND,
-                           note=SPRINT + ' Clickers (mwm-clicked) see the MIRACLE200 card; everyone else sees $797. If Lisa opens $597 to the whole list for the last 48 hours, use the clicker card for sp-m3 and sp-m4.')
+                           note=SPRINT + ' $597 with MIRACLE200 is open to everyone for the final week, so every email shows the code card.')
 
 series7 = [
 dict(id='sp-b1', send='Tuesday, December 8, 10:00 am PT',

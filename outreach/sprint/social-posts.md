@@ -7,7 +7,7 @@ Images are in `outreach/ads/png/` (feed 4:5 `-feed.png`, Stories 9:16 `-story.pn
 - **Goal:** More website visitors. **Button:** Learn more (P1, P3) or Sign up (P2).
 - **Audience:** create one saved audience, "Warm: Lisa", and use it for every boost: people who engaged with the Instagram account or Facebook Page in the last 365 days, plus website visitors in the last 60 days (needs the pixel), plus a custom list of the Kit tags `masterclass-nov19`, `masterclass-dec3`, `quiz-lead` and `instagram-dm` (upload as a customer list). Exclude `mwm-buyer`. Age 35+, United States.
 - **Budget:** $20 a day per boosted post for 3 days (about $180 in all), on top of the retargeting ads. Stop every boost at 5:30 pm PT on Dec 14.
-- **Why warm only:** P2 shows the $597 price, which is for warm audiences. Don't boost P2 to cold audiences.
+- **Price:** $597 with MIRACLE200 is open to everyone this final week, so any post can mention it.
 - **Policy:** these talk about the course, not the viewer's finances, so they fit Meta's personal-attributes rule.
 
 ## P1 · "We begin Monday" · post and boost Mon Dec 7
