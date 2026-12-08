@@ -589,11 +589,11 @@ var COHORT = {
     '2027-02-11T17:30:00-08:00'
   ],
   minutes: 90,
-  // code offer: from start to deadline (Pacific time) the page shows this price and a code.
-  // Everyone sees defaultCode; a link like /course/?code=FLOW200 shows that code instead, if it is listed in codes.
-  // Before start or after the deadline, the page shows full price.
+  // code offer: from start to deadline (Pacific time), a link like /course/?code=MIRACLE200 shows this price and the code,
+  // but only for the codes listed. Without a code, or with any other code, the page shows full price.
+  // (To show a code to every visitor, add defaultCode: 'MIRACLE200'.) Before start or after the deadline: full price.
   // The code itself is checked again at Kit's checkout, so set the same dates on every code in Kit.
-  attendee: { price: 597, start: '2026-12-02T00:00:00-08:00', deadline: '2026-12-14T17:30:00-08:00', label: 'Your price', codes: ['MIRACLE200', 'FLOW200'], defaultCode: 'MIRACLE200' },
+  attendee: { price: 597, start: '2026-12-02T00:00:00-08:00', deadline: '2026-12-14T17:30:00-08:00', label: 'Your price', codes: ['MIRACLE200', 'FLOW200'] },
   // codes that no longer work: a link with one shows full price and an "expired" note instead
   expiredCodes: []
 };

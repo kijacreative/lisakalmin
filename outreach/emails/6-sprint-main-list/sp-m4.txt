@@ -14,14 +14,20 @@ Hi {{ subscriber.first_name | default: "there" }},
 
 Money Wealth and Miracles begins tonight at 5:30 pm PT. Enrollment closes when we start, and the next group won't be until later in the year.
 
-LAST DAY
+{% if subscriber.tags contains "mwm-clicked" %}LAST DAY
 $597 (regularly $797)
 Paid in full, with the code MIRACLE200
 Through Monday, December 14 at 5:30 pm PT
 Code: MIRACLE200
 
 Join before 5:30 pm PT:
-https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m4
+https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m4{% else %}MONEY WEALTH AND MIRACLES
+Begins Monday, December 14
+Six live sessions on Zoom, 5:30 to 7:00 pm PT
+Every session recorded, $797
+
+Join before 5:30 pm PT:
+https://www.lisakalmin.com/course/?utm_source=kit&utm_medium=email&utm_campaign=mwm-dec&utm_content=sp-m4{% endif %}
 
 See you tonight, I hope.
 

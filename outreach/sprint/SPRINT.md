@@ -2,7 +2,7 @@
 
 **Where we are:** 9 people have joined Money Wealth and Miracles.
 **Goal:** at least 20 by Monday, December 14 at 5:30 pm PT, so **11 more in 7 days**. We plan for 13, because some channels will come in under.
-**Price:** **$597 with MIRACLE200 for everyone this final week** (regularly $797). It's on now and ends Dec 14 at 5:30 pm PT, when the group begins.
+**Price:** $797. **$597 with MIRACLE200** (on now, ends Dec 14 at 5:30 pm PT) for warm people: masterclass registrants (Nov 19 and Dec 3), main-list clickers, Instagram conversations, Lisa's candidate list, and friends of anyone in the course. The main list sees $797; the course page shows $597 only with the code in the link (`?code=MIRACLE200`).
 
 ## Where the 11 come from
 
