@@ -1,6 +1,7 @@
-Subject: You're in! Welcome to Money, Wealth & Miracles
+Subject: You're in! Welcome to Money Wealth and Miracles
 Preview text: Module 1 is Monday, December 14 at 5:30 pm PT. Here are all six dates.
 Send: automatically right after purchase (Kit product purchase trigger, or the first email of the buyers' sequence)
+Template: purchase-confirmation.html (built on kit-template.html)
 
 ------------------------------------------------------------
 
@@ -8,28 +9,34 @@ You're in!
 
 Hi {{ subscriber.first_name | default: "there" }},
 
-Congratulations on opening your flow of money and investing in yourself through my amazing course, Money, Wealth & Miracles!
+Congratulations on opening your flow of money and investing in yourself through my course, Money Wealth and Miracles!
 
 I am thrilled to guide you on your journey, and I'm excited about your shift to align yourself with the FLOW!
 
-YOUR WORKSHOP SCHEDULE
-Module 1: Monday, December 14, 2026 at 5:30 pm PT
-Six live sessions on Zoom, 90 minutes each. Every session is recorded.
+YOUR COURSE SCHEDULE
+Starts Monday, December 14
+Six live sessions on Zoom, 5:30 to 7:00 pm PT. Every session is recorded.
 
-Module 1: Mon, Dec 14, 2026, 5:30 to 7:00 pm PT
-Module 2: Tue, Jan 5, 2027, 5:30 to 7:00 pm PT
-Module 3: Mon, Jan 18, 2027, 5:30 to 7:00 pm PT
-Module 4: Thu, Jan 28, 2027, 5:30 to 7:00 pm PT
-Module 5: Thu, Feb 4, 2027, 5:30 to 7:00 pm PT
-Module 6: Thu, Feb 11, 2027, 5:30 to 7:00 pm PT
+Module 1: Mon, Dec 14, 2026
+Module 2: Tue, Jan 5, 2027
+Module 3: Mon, Jan 18, 2027
+Module 4: Thu, Jan 28, 2027
+Module 5: Thu, Feb 4, 2027
+Module 6: Thu, Feb 11, 2027
 
-Save these dates in your calendar now. I'll send a reminder with your Zoom link and more detail before Module 1.
+Save these dates in your calendar now. I'll send your Zoom link and everything you need before Module 1.
 
-In the meantime, if you attended the Opening the Flow of Money masterclass, keep using what you learned, and feel free to reach out if you have any questions. Just reply to this email.
+If you came to the Opening the Flow of Money masterclass, keep using what you learned. And if you have any questions, just reply to this email.
 
-BRING A PAL
-Do you have friends or family you'd like to join you? It's fun to participate with a pal! Forward this email, or share this link:
-https://www.lisakalmin.com/course/?utm_source=referral&utm_medium=email&utm_campaign=mwm-purchase
+One small question: who told you about the course? Hit reply and let me know. I love to thank them.
+
+BRING A FRIEND
+Is there someone you'd love to have in the room with you? It's so much more fun with a pal. Until we begin on Monday, December 14, anyone you invite joins for $597 instead of $797 with the code MIRACLE200.
+
+Your friend link:
+https://www.lisakalmin.com/course/?code=MIRACLE200&utm_source=referral&utm_medium=email&utm_campaign=mwm-purchase&utm_content=ref-{{subscriber.id}}
+
+Send it to them, or simply forward this email.
 
 See you on the 14th!
 Lisa
@@ -39,7 +46,7 @@ Transformational Mindset Wizard
 Author of "The Problem Is How You See the Problem"
 
 ------------------------------------------------------------
-You're receiving this because you enrolled in Money, Wealth & Miracles.
+You're receiving this at {{ subscriber.email_address }} because you joined Lisa Kalmin's list.
 Unsubscribe: {{ unsubscribe_url }}
 Update your preferences: {{ subscriber_preferences_url }}
 {{ address }}
