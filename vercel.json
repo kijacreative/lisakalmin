@@ -24,6 +24,19 @@
           "value": "noindex, nofollow, noarchive"
         }
       ]
+    },
+    {
+      "source": "/abundance/10-principles-of-abundance.pdf",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"10-Principles-of-Abundance-Lisa-Kalmin.pdf\""
+        }
+      ]
     }
   ],
   "trailingSlash": true,
