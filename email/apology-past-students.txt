@@ -1,0 +1,19 @@
+Subject: My apologies
+Preview text: That registration email wasn't meant for you, but I do have something for you.
+
+Hi {{ subscriber.first_name | default: "friend" }},
+
+I want to personally apologize that you received an email saying you had registered for Money, Wealth & Miracles.
+
+As a past participant, the AI gods must have felt your energy. I do want you to know you can review the course for $197 ($400 off the new student price!). Just reply if that is of interest to you.
+
+Thank you for your past support, and I apologize for the error!
+
+With love,
+Lisa
+
+--
+Lisa Kalmin
+Transformational Mindset Wizard
+Author of "The Problem Is How You See the Problem"
+lisakalmin.com

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>My apologies</title>
+<!--
+  Apology to past students who were sent the "you're registered" email by mistake.
+  Plain white, no branding except Lisa's signature.
+  Subject: My apologies
+  Preview text: That registration email wasn't meant for you, but I do have something for you.
+  Kit: paste this whole file as a custom HTML template for this one email (Kit requires the
+  {{ message_content }} tag, placed at the end of the letter). Leave the editor body empty.
+-->
+<style>
+  body{margin:0;padding:0;width:100%!important;background:#ffffff;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
+  table{border-collapse:collapse}
+  img{border:0;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic}
+  .content p{margin:0 0 16px}
+  .foot a{color:#888888}
+  @media (max-width:620px){ .px{padding-left:20px!important;padding-right:20px!important} }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#ffffff;">
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">That registration email wasn't meant for you, but I do have something for you.&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#ffffff;">
+<tr><td align="center">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;">
+
+<tr><td class="px content" style="padding:32px 32px 8px;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:25px;color:#222222;text-align:left;">
+<p style="margin:0 0 16px;">Hi {{ subscriber.first_name | default: "friend" }},</p>
+<p style="margin:0 0 16px;">I want to personally apologize that you received an email saying you had registered for Money, Wealth &amp; Miracles.</p>
+<p style="margin:0 0 16px;">As a past participant, the AI gods must have felt your energy. I do want you to know you can review the course for $197 ($400 off the new student price!). Just reply if that is of interest to you.</p>
+<p style="margin:0 0 16px;">Thank you for your past support, and I apologize for the error!</p>
+<p style="margin:0 0 4px;">With love,</p>
+<p style="margin:0 0 28px;">Lisa</p>
+
+<!-- signature -->
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e5e5e5;">
+<tr><td style="padding:18px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#555555;">
+<a href="https://www.lisakalmin.com/" style="text-decoration:none;"><img src="https://www.lisakalmin.com/email/logo-email.png" width="200" height="34" alt="Lisa Kalmin, Breakthrough Coach" style="display:block;width:200px;height:auto;margin:0 0 12px;"></a>
+<strong style="color:#2F3B33;">Lisa Kalmin</strong><br>
+Transformational Mindset Wizard<br>
+Author of <em>The Problem Is How You See the Problem</em><br>
+<a href="https://www.lisakalmin.com/" style="color:#A04E5C;text-decoration:none;">lisakalmin.com</a>
+</td></tr>
+</table>
+
+<!-- Kit needs this tag. Leave the editor body empty; anything typed there appears here. -->
+{{ message_content }}
+</td></tr>
+
+<tr><td class="px foot" style="padding:28px 32px 32px;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#888888;text-align:left;">
+<a href="{{ unsubscribe_url }}" style="color:#888888;text-decoration:underline;">Unsubscribe</a> &nbsp;·&nbsp; {{ address }}
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
